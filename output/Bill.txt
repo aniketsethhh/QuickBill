@@ -1,0 +1,7 @@
+chips:20:5
+biscuit:20:1
+chips:20:2
+apple:80:90
+tea:200:50
+coffee:300:60
+coffee 600 50
